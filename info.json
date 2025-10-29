@@ -1,10 +1,26 @@
 {
-  "id": "plugin.com.pot-app.lingva",
+  "id": "plugin.com.TzuLao.deepseek",
   "plugin_type": "translate",
-  "icon": "lingva.svg",
-  "display": "Lingva",
-  "homepage": "https://github.com/pot-app/pot-app-translate-plugin-template",
-  "needs": [{ "key": "requestPath", "display": "请求地址" }],
+  "icon": "deepseek.svg",
+  "display": "deepseek",
+  "homepage": "https://github.com/tzulao55/pot-app-translate-plugin-deepseek",
+  "needs": [
+    {
+      "key": "model",
+      "display": "模型选择",
+      "type": "select",
+      "options": {
+        "deepseek-chat": "deepseek-chat",
+        "deepseek-reasoner": "deepseek-reasoner"
+      },
+      "default": "deepseek-chat"
+    },
+    {
+      "key": "apiKey",
+      "display": "API密钥",
+      "type": "input"
+    }
+  ],
   "language": {
     "auto": "auto",
     "zh_cn": "zh",
